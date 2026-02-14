@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    background: linear-gradient(135deg, #0f1c3f, #1e3a8a);
+    color: white;
+    overflow: hidden;
+}
+
+
+#container {
+    display: flex; /* Use flexbox layout */
+    flex-direction: column; /* Stack elements vertically */
+    align-items: center; /* Center-align items horizontally */
+    justify-content: center; /* Center-align items vertically */
+    height: 100vh; /* Make the container full viewport height */
+}
+
+#image-container {
+    /* This container will hold the images */
+}
+
+#question {
+    font-family: 'Sacramento', cursive;
+    font-size: 58px;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+
+#options {
+    margin-top: 20px; /* Add space above the options */
+}
+
+button {
+    padding: 12px 28px;
+    margin: 0 15px;
+    font-size: 28px;
+    font-family: 'Sacramento', cursive;
+    background: linear-gradient(45deg, #ff4e8d, #ff6ec7);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.hearts {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+.hearts::before {
+    content: "💙 💙 💙 💙 💙 💙 💙 💙 💙 💙";
+    position: absolute;
+    width: 100%;
+    animation: floatHearts 18s linear infinite;
+    font-size: 26px;
+    opacity: 0.5;
+}
+
+@keyframes floatHearts {
+    0% { transform: translateY(100vh); }
+    100% { transform: translateY(-100vh); }
+}
